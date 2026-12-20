@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodeSync</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="../../assets/icons/icon32.png" alt="" width="24" height="24" />
+        <span class="brand-name">CodeSync</span>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle theme"></button>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" data-view="dashboard" aria-selected="true">Dashboard</button>
+      <button class="tab" role="tab" data-view="platforms" aria-selected="false">Platforms</button>
+      <button class="tab" role="tab" data-view="github" aria-selected="false">GitHub</button>
+      <button class="tab" role="tab" data-view="sync" aria-selected="false">Sync</button>
+      <button class="tab" role="tab" data-view="history" aria-selected="false">History</button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <main id="view" class="view"></main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

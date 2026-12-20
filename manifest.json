@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "CodeSync",
+  "version": "0.2.0",
+  "description": "Automatically sync your Accepted coding solutions from LeetCode, CodeChef, GeeksforGeeks and Codeforces to GitHub.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "32": "assets/icons/icon32.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "action": {
+    "default_title": "CodeSync",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "32": "assets/icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "notifications", "alarms", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://github.com/*"
+  ],
+  "optional_host_permissions": [
+    "https://leetcode.com/*",
+    "https://*.codechef.com/*",
+    "https://*.geeksforgeeks.org/*",
+    "https://codeforces.com/*"
+  ]
+}
